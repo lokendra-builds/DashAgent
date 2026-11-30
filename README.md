@@ -12,7 +12,7 @@
 
 [![Star this repo](https://img.shields.io/github/stars/lokendra-builds/dashagent?style=for-the-badge&logo=github&label=%E2%AD%90%20Star%20this%20repo&color=yellow)](https://github.com/lokendra-builds/dashagent/stargazers)
 
-[![Live demo](https://img.shields.io/badge/Live_demo-open-7c3aed?style=for-the-badge)](https://lokendra-builds.github.io/dashagent/)
+[![Live demo](https://img.shields.io/badge/Live_demo-open-7c3aed?style=for-the-badge)](https://lokendra-builds.github.io/DashAgent/)
 &nbsp;
 [![MIT license](https://img.shields.io/badge/license-MIT-2563eb?style=for-the-badge)](LICENSE)
 &nbsp;
